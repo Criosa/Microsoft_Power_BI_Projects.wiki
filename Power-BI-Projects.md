@@ -13,7 +13,7 @@ You can interact with the project at this link: [Project 2-World Population Indi
 
 
 
-###Bienvenido a mi repositorio de proyectos de Microsoft Power BI. El principal objetivo del repositorio es compartir algunos proyectos que he desarrollado en la plataforma de Power BI con el fin de mostrar el uso de las herramientas internas para el correcto análisis y visualización de los datos, lo cual, nos permitirá realizar una mejor toma de decisiones. Todos los proyectos fueron basados en el curso de [Análisis de datos y Business Intelligence](https://www.udemy.com/course/power-bi-analisis-datos-business-intelligence/) por Udemy, pero desarrollados y publicados por [mí](https://www.linkedin.com/in/cesarriosag/).
+### Bienvenido a mi repositorio de proyectos de Microsoft Power BI. El principal objetivo del repositorio es compartir algunos proyectos que he desarrollado en la plataforma de Power BI con el fin de mostrar el uso de las herramientas internas para el correcto análisis y visualización de los datos, lo cual, nos permitirá realizar una mejor toma de decisiones. Todos los proyectos fueron basados en el curso de [Análisis de datos y Business Intelligence](https://www.udemy.com/course/power-bi-analisis-datos-business-intelligence/) por Udemy, pero desarrollados y publicados por [mí](https://www.linkedin.com/in/cesarriosag/).
 
 #### Proyecto 1 – Venta de videojuegos a nivel mundial
 En este primer proyecto; trabajé con algunas herramientas de visualización de datos como listas, gráficos de barra, gráficos de pastel, tablas, filtros y tarjetas; lo cual nos permitió analizar el mercado de los videojuegos a nivel mundial, identificando las plataformas y géneros de videojuegos mas vendidos.
