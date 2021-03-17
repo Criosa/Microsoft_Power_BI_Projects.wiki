@@ -10,3 +10,19 @@ In the second project I used data management to identify the main indicators wor
 
 You can interact with the project at this link: [Project 2-World Population Indicators](https://app.powerbi.com/view?r=eyJrIjoiNzIwMTg0ZTgtODdmYS00MTc2LTljMDItMzVkMzk5ODlmZjQ0IiwidCI6ImJkNWVjMDYxLTdjYmQtNDlmNy04NDI0LTgzZmNmODMxMjg0OSJ9)
 
+
+
+
+###Bienvenido a mi repositorio de proyectos de Microsoft Power BI. El principal objetivo del repositorio es compartir algunos proyectos que he desarrollado en la plataforma de Power BI con el fin de mostrar el uso de las herramientas internas para el correcto análisis y visualización de los datos, lo cual, nos permitirá realizar una mejor toma de decisiones. Todos los proyectos fueron basados en el curso de [Análisis de datos y Business Intelligence](https://www.udemy.com/course/power-bi-analisis-datos-business-intelligence/) por Udemy, pero desarrollados y publicados por [mí](https://www.linkedin.com/in/cesarriosag/).
+
+#### Proyecto 1 – Venta de videojuegos a nivel mundial
+En este primer proyecto; trabajé con algunas herramientas de visualización de datos como listas, gráficos de barra, gráficos de pastel, tablas, filtros y tarjetas; lo cual nos permitió analizar el mercado de los videojuegos a nivel mundial, identificando las plataformas y géneros de videojuegos mas vendidos.
+
+Puedes interactuar con el proyecto dando clic a continuación: [Proyecto 1–Venta de videojuegos a nivel mundial](https://app.powerbi.com/view?r=eyJrIjoiNzY3NzBiZWMtOWY3NS00ZGI1LWI3ZjYtMjNjYzJiZjgzNGM3IiwidCI6ImJkNWVjMDYxLTdjYmQtNDlmNy04NDI0LTgzZmNmODMxMjg0OSJ9)
+
+Proyecto 2 – Indicadores de población mundial
+En el segundo proyecto hicimos uso del manejo datos para identificar los principales indicadores a nivel mundial sobre distintos ámbitos. En la primera página podrás identificar el uso de tablas, arboles de decisión y mapas para identificar el número de población a nivel mundial. Pudimos relacionar tablas que nos permitieron en la segunda página crear columnas condicionales y correlaciones para analizar la mortalidad y esperanza de vida y su relación con el continente de origen.
+
+Puedes interactuar con el proyecto dando clic a continuación: [Proyecto 2–Indicadores de población mundial](https://app.powerbi.com/view?r=eyJrIjoiNzIwMTg0ZTgtODdmYS00MTc2LTljMDItMzVkMzk5ODlmZjQ0IiwidCI6ImJkNWVjMDYxLTdjYmQtNDlmNy04NDI0LTgzZmNmODMxMjg0OSJ9)
+
+
