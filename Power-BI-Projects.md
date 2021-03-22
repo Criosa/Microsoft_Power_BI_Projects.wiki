@@ -13,7 +13,7 @@ You can interact with the project at this link: [Project 2-World Population Indi
 #### Porject 4 - Finance.
 
 
-You can interact with the project at this link: [Project 4-Finance](https://app.powerbi.com/view?r=eyJrIjoiMWVkYjA2N2UtYzUzMS00ZjhkLWE2MWQtZmY1MGQwNDc3YmE0IiwidCI6ImJkNWVjMDYxLTdjYmQtNDlmNy04NDI0LTgzZmNmODMxMjg0OSJ9&pageName=ReportSection)
+You can interact with the project at this link: [Project 4-Finance]()
 
 
 
