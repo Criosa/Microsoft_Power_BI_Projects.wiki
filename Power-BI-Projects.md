@@ -10,6 +10,11 @@ In the second project I used data management to identify the main indicators wor
 
 You can interact with the project at this link: [Project 2-World Population Indicators](https://app.powerbi.com/view?r=eyJrIjoiNzIwMTg0ZTgtODdmYS00MTc2LTljMDItMzVkMzk5ODlmZjQ0IiwidCI6ImJkNWVjMDYxLTdjYmQtNDlmNy04NDI0LTgzZmNmODMxMjg0OSJ9)
 
+#### Porject 4 - Finance.
+
+
+You can interact with the project at this link: [Project 4-Finance](https://app.powerbi.com/view?r=eyJrIjoiMWVkYjA2N2UtYzUzMS00ZjhkLWE2MWQtZmY1MGQwNDc3YmE0IiwidCI6ImJkNWVjMDYxLTdjYmQtNDlmNy04NDI0LTgzZmNmODMxMjg0OSJ9)
+
 
 
 
