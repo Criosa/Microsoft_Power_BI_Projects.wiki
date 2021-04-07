@@ -37,4 +37,16 @@ En el segundo proyecto hicimos uso del manejo datos para identificar los princip
 
 Puedes interactuar con el proyecto dando clic a continuación: [Proyecto 2–Indicadores de población mundial](https://app.powerbi.com/view?r=eyJrIjoiNzIwMTg0ZTgtODdmYS00MTc2LTljMDItMzVkMzk5ODlmZjQ0IiwidCI6ImJkNWVjMDYxLTdjYmQtNDlmNy04NDI0LTgzZmNmODMxMjg0OSJ9)
 
+#### Porject 3 - Indicadores clave de Recursos Humanos.
+
+Puedes interactuar con el proyecto dando clic a continuación: [Proyecto 3-Indicadores clave de Recursos Humanos](https://app.powerbi.com/view?r=eyJrIjoiNDQ2ZmVjZDYtZDViMi00OGExLWJhZmQtMzBlYWUyOTRmNTIzIiwidCI6ImJkNWVjMDYxLTdjYmQtNDlmNy04NDI0LTgzZmNmODMxMjg0OSJ9)
+
+#### Porject 4 - Finanzas.
+
+Puedes interactuar con el proyecto dando clic a continuación: [Proyecto 4-Finanzas](https://app.powerbi.com/view?r=eyJrIjoiMWVkYjA2N2UtYzUzMS00ZjhkLWE2MWQtZmY1MGQwNDc3YmE0IiwidCI6ImJkNWVjMDYxLTdjYmQtNDlmNy04NDI0LTgzZmNmODMxMjg0OSJ9&pageName=ReportSection)
+
+#### Porject 5 - Pronósticos.
+
+Puedes interactuar con el proyecto dando clic a continuación: [Proyecto 5-Pronósticos](https://app.powerbi.com/view?r=eyJrIjoiYTRiM2I1YmEtNDhkNS00YzZiLWExZGMtMjZmNWU3YzA1YjQ1IiwidCI6ImJkNWVjMDYxLTdjYmQtNDlmNy04NDI0LTgzZmNmODMxMjg0OSJ9)
+
 
