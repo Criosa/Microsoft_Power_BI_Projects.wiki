@@ -24,6 +24,7 @@ You can interact with the project at this link: [Project 5-Forecast](https://app
 
 
 
+_______________________________________________________________________________________________________________________________________________________
 
 ### Bienvenido a mi repositorio de proyectos de Microsoft Power BI. El objetivo principal del repositorio es compartir algunos proyectos que he desarrollado en la plataforma de Power BI con el fin de mostrar el uso de las herramientas internas para el correcto análisis y visualización de los datos, lo cual, nos permitirá realizar una mejor toma de decisiones. Todos los proyectos fueron basados en el curso de [Análisis de datos y Business Intelligence](https://www.udemy.com/course/power-bi-analisis-datos-business-intelligence/) por Udemy, pero desarrollados y publicados por [mí](https://www.linkedin.com/in/cesarriosag/).
 
