@@ -33,7 +33,7 @@ En este primer proyecto; trabajé con algunas herramientas de visualización de 
 Puedes interactuar con el proyecto dando clic a continuación: [Proyecto 1–Venta de videojuegos a nivel mundial](https://app.powerbi.com/view?r=eyJrIjoiNzY3NzBiZWMtOWY3NS00ZGI1LWI3ZjYtMjNjYzJiZjgzNGM3IiwidCI6ImJkNWVjMDYxLTdjYmQtNDlmNy04NDI0LTgzZmNmODMxMjg0OSJ9)
 
 #### Proyecto 2 – Indicadores de población mundial
-En el segundo proyecto hice uso del manejo datos para identificar los principales indicadores a nivel mundial sobre distintos ámbitos. En la primera página podrás identificar el uso de tablas, arboles de decisión y mapas para analizar el número de población a nivel mundial. Relacioné tablas que nos permitieron, en la segunda página, crear columnas condicionales y correlaciones para identificar la mortalidad y esperanza de vida y su relación con el continente de origen.
+En el segundo proyecto hice uso del manejo datos para identificar los principales indicadores a nivel mundial sobre distintos ámbitos. En la primera página podrás identificar el uso de tablas, arboles de decisión y mapas para analizar el número de población a nivel mundial. En la segunda página, relacioné tablas que nos permitieron crear columnas condicionales y correlaciones para identificar la mortalidad y esperanza de vida y su relación con el continente de origen.
 
 Puedes interactuar con el proyecto dando clic a continuación: [Proyecto 2–Indicadores de población mundial](https://app.powerbi.com/view?r=eyJrIjoiNzIwMTg0ZTgtODdmYS00MTc2LTljMDItMzVkMzk5ODlmZjQ0IiwidCI6ImJkNWVjMDYxLTdjYmQtNDlmNy04NDI0LTgzZmNmODMxMjg0OSJ9)
 
